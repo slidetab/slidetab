@@ -92,6 +92,8 @@ It goes online in two cases:
 1. **Weekly update check.** At most once every 7 days it fetches a signed `version.json` from `slidetab.app`, sending only the app version. You can turn this off in the menu bar menu (**Check for Updates Weekly**).
 2. **License activation.** When you buy, activate or deactivate, it sends your license key and a one-way hardware hash to `activate.slidetab.app`. After that, the license is verified offline.
 
+The licensing code is open source, so you don't have to take this on trust: it's [SeatStamp](https://github.com/denissitnikov/seatstamp).
+
 The full policy, including the website's cookie-free aggregate counters, is at [slidetab.app/privacy](https://slidetab.app/privacy).
 
 ## Uninstall
@@ -111,3 +113,5 @@ security delete-generic-password -s com.slidetab.macos.license-vault
 - License or purchase questions: [denis@slidetab.app](mailto:denis@slidetab.app).
 
 SlideTab is a paid app. Its source code isn't published here. This repository holds the release notes and the issue tracker.
+
+The animated background on slidetab.app is [sphere-gl](https://github.com/denissitnikov/sphere-gl), which is open source too.
