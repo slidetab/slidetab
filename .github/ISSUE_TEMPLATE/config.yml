@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: License or purchase help
+    url: mailto:denis@slidetab.app
+    about: Activation, seats, refunds and receipts. Please don't post license keys in public issues.
+  - name: Privacy policy
+    url: https://slidetab.app/privacy
+    about: Everything SlideTab sends over the network, and when.

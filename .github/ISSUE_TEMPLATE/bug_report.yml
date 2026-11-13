@@ -1,0 +1,44 @@
+name: Bug report
+description: Something in SlideTab doesn't work as expected.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what SlideTab did instead. A screen recording helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SlideTab version
+      description: Menu bar icon › About SlideTab.
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac
+      placeholder: macOS 15.1, MacBook Air M2
+    validations:
+      required: true
+  - type: dropdown
+    id: trackpad
+    attributes:
+      label: Trackpad
+      options:
+        - Built-in trackpad
+        - Magic Trackpad
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: apps
+    attributes:
+      label: Apps involved
+      description: If the problem only happens with certain apps (a browser, an editor, a game), name them.
+  - type: markdown
+    attributes:
+      value: Please don't post your license key or purchase email here. For license and purchase questions, email denis@slidetab.app.
