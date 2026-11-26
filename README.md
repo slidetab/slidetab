@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/macOS-14%2B-1d1d1f?style=flat-square&logo=apple&logoColor=white" alt="macOS 14 or later" />
   <img src="https://img.shields.io/badge/Universal-Apple_Silicon_%C2%B7_Intel-1d1d1f?style=flat-square" alt="Universal: Apple Silicon and Intel" />
-  <img src="https://img.shields.io/badge/Price-30--day_trial_%C2%B7_%249_once-F05138?style=flat-square" alt="30-day trial, then $9 once" />
+  <img src="https://img.shields.io/badge/Price-Free_%C2%B7_%249_Pro-F05138?style=flat-square" alt="30-day Pro trial, free forever, or $9 Pro once" />
   <img src="https://img.shields.io/badge/Privacy-No_Telemetry-10B981?style=flat-square" alt="No telemetry" />
 </p>
 
@@ -38,7 +38,7 @@ brew install --cask slidetab/tap/slidetab
 
 **Direct download:** [SlideTab.dmg](https://slidetab.app/download/SlideTab.dmg). Universal binary for Apple Silicon and Intel, macOS 14 Sonoma or later.
 
-Every feature is unlocked for 30 days, with no account and no card. After that, a license is **$9 once** for up to 2 Macs, with no subscription (local pricing in EUR, JPY, CNY, TWD, KRW and INR on the website).
+Every install starts with a **30-day free trial of SlideTab Pro** (no account, no card), then drops cleanly to **SlideTab Free forever** — window switching never locks. **SlideTab Pro** is **$9 once** (1 Mac, all future updates included, no subscription; `$59` Team pack for 10 Macs; local pricing in EUR, JPY, CNY, TWD, KRW and INR on the website).
 
 ## What it does
 
@@ -89,7 +89,7 @@ SlideTab asks for **Accessibility** permission only, never Screen Recording. It 
 
 It goes online in two cases:
 
-1. **Weekly update check.** At most once every 7 days it fetches a signed `version.json` from `slidetab.app`, sending only the app version. You can turn this off in the menu bar menu (**Check for Updates Weekly**).
+1. **Weekly update check.** At most once every 7 days it fetches a signed `version2.json` from `slidetab.app`, sending only the app version. You can turn this off in the menu bar menu (**Check for Updates Weekly**).
 2. **License activation.** When you buy, activate or deactivate, it sends your license key and a one-way hardware hash to `activate.slidetab.app`. After that, the license is verified offline.
 
 The licensing code is open source, so you don't have to take this on trust: it's [SeatStamp](https://github.com/denissitnikov/seatstamp).
