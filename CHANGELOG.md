@@ -2,16 +2,18 @@
 
 ## [1.9] - 2026-11-25
 
-Faster internal modular architecture, unified event-tap management, and Resting-Thumb Clutch 2-finger Up 100% window expand
+Crystal Spectrum Glide icon, modular SwiftPM targets, unified event-tap management, and Resting-Thumb Clutch 100% expand
 
+- Crystal Spectrum Glide icon: new app icon and menu bar icon across the bundle, Settings, and website
 - Resting-Thumb Clutch Split: park your thumb on the bottom edge and glide 2 fingers Up to expand the current window to 100% of the screen, while Left/Right splits to 50% (or remaining space) and a 2nd same-side bounce restores your floating window
-- Modular target architecture: isolated SlideTabModel and SlideTabSeasonalArt targets, unified ManagedEventTap lifecycle across all input monitors, and split core runtime and HUD modules for faster builds and zero UI or capability regressions
+- Modular target architecture: isolated SlideTabModel and SlideTabSeasonalArt targets, unified ManagedEventTap lifecycle across all input monitors, and split core runtime and HUD modules for faster incremental builds
+- Licensing: new personal SlideTab Pro licenses activate on 1 Mac (the $59 Team pack stays at 10 Macs)
 
 ## [1.8] - 2026-11-24
 
 SlideTab Free forever + flat $9 SlideTab Pro, Carry & Drop with Park, and instant `F` / `/` (`⌘F`) Switch Bar filtering
 
-- SlideTab is now free forever; Pro is one $9 purchase: every install starts with a 30-day trial of full SlideTab Pro, then drops cleanly to SlideTab Free on day 31 — nothing ever locks and window switching never stops working. Existing paid licenses are SlideTab Pro forever with no action needed
+- SlideTab is now free forever; Pro is one $9 purchase: every install starts with a 30-day trial of full SlideTab Pro, then drops cleanly to SlideTab Free on day 31. Nothing locks and window switching never stops working. Existing paid licenses are SlideTab Pro forever with no action needed
 - Flat lifetime pricing: SlideTab Pro is one purchase ($9 · 9 € · ¥1,480 · ¥58 · NT$288 · ₩12,000 · ₹499 by region) for 2 Macs with all future updates included, never on sale and never cheaper ($59 Team pack for 10 Macs; free licenses by email for students and open-source maintainers)
 - SlideTab Free, forever: every trigger (top-edge scrub, Hold & Slide, Instant Slide, Resting-Thumb Clutch, Mouse Scroll Switch, clamshell mode), 1-tap ping-pong, cross-Space switching, smart window labels with branch/port tags, audio and unread badges, all skins and appearance options, W/Q/force-quit/D/H/⌘Z window cleanup, Try Keys Live, all 6 languages, Coding hook install, and a passive Needs You dot on waiting agents
 - Calm Free-tier Settings & HUD cues: Pro controls stay visible in Settings with your saved values intact, inline `PRO` badge tooltips, live `Try` stage demos, and a quiet `SlideTab Free · Pro` titlebar shortcut to `About`; pressing a Pro key in the Switch Bar shows a small lock in the key legend and a one-line inline hint at most once per key per day

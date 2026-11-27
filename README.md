@@ -20,7 +20,7 @@
   <a href="https://slidetab.app/download/SlideTab.dmg"><strong>Download</strong></a> ·
   <a href="#install">Homebrew</a> ·
   <a href="https://slidetab.app">Website</a> ·
-  <a href="https://slidetab.app/feel">Try it in your browser</a> ·
+  <a href="https://slidetab.app">Try it in your browser</a> ·
   <a href="https://github.com/slidetab/slidetab/issues">Feedback</a>
 </p>
 
@@ -38,7 +38,7 @@ brew install --cask slidetab/tap/slidetab
 
 **Direct download:** [SlideTab.dmg](https://slidetab.app/download/SlideTab.dmg). Universal binary for Apple Silicon and Intel, macOS 14 Sonoma or later.
 
-Every install starts with a **30-day free trial of SlideTab Pro** (no account, no card), then drops cleanly to **SlideTab Free forever** — window switching never locks. **SlideTab Pro** is **$9 once** (1 Mac, all future updates included, no subscription; `$59` Team pack for 10 Macs; local pricing in EUR, JPY, CNY, TWD, KRW and INR on the website).
+Every install starts with a **30-day free trial of SlideTab Pro** (no account, no card), then drops cleanly to **SlideTab Free forever**. Window switching never locks. **SlideTab Pro** is **$9 once** (1 Mac, all future updates included, no subscription; `$59` Team pack for 10 Macs; local pricing in EUR, JPY, CNY, TWD, KRW and INR on the website).
 
 ## What it does
 
@@ -74,7 +74,11 @@ Prefer reading titles to recognizing icons? Switch to the list layout and glide 
 
 ### And the rest
 
-- **Three scopes:** every window on your Mac, only the current app's windows (a trackpad `` ⌘ ` ``), or apps only (classic `⌘ Tab`).
+- **Three scopes and instant filter:** every window on your Mac, only the current app's windows (a trackpad `` ⌘ ` ``), or apps only (classic `⌘ Tab`). Press `F`, `/`, or `⌘F` in the bar to filter open windows and browser tabs by title, app, git branch, or `:port`.
+- **Carry & Drop with Park:** hold 3+ fingers mid-drag (or tap `Space`) to drag files across windows and Spaces, or drop onto `Park` to batch items in a floating Carry Pill.
+- **Resting-Thumb Clutch and Mouse Scroll Switch:** park your thumb on the bottom edge and glide 2 fingers left or right to split a window 50/50, or up to expand to 100%. On desktop or closed-lid Macs, hold a modifier and scroll (`⌥ + Scroll`) to drive the Switch Bar.
+- **Demo Shield:** press `B` in the Switch Bar (or turn it on automatically during calls) to hide personal messengers from the bar and your screen while presenting.
+- **Live Cockpit for coding agents:** optional local hooks for Claude Code, Codex, Gemini CLI, Cursor, and Antigravity show `Working`, `Needs You`, `Done`, and `Failed` badges with branch and `:port` tags over local `DistributedNotificationCenter`.
 - **Plays well with macOS:** Mission Control, App Exposé and Spaces gestures pass straight through. Using Three-Finger Drag? The two-finger top-edge mode leaves every other gesture free.
 - **Multi-monitor aware:** raising a window on one display leaves the app's other windows where they are. Minimized and hidden windows wait at the end of the bar.
 - **Doesn't freeze with your apps:** a beachballing app can't stall the bar, because SlideTab stops waiting on it after a fraction of a second.
@@ -100,7 +104,7 @@ The full policy, including the website's cookie-free aggregate counters, is at [
 
 Drag SlideTab to the Trash, or run `brew uninstall --cask slidetab`.
 
-To keep the trial from resetting, a plain uninstall leaves three small files behind. None of them contain personal data. To remove them too, run `brew uninstall --zap --cask slidetab`, or:
+To keep the trial from resetting, a plain uninstall leaves three small files behind. None of them contain personal data. `brew uninstall --zap --cask slidetab` removes the Application Support and Caches folders; to delete the Keychain item as well (or remove all three manually), run:
 
 ```bash
 rm -rf ~/Library/Application\ Support/com.slidetab.macos ~/Library/Caches/com.slidetab.macos
