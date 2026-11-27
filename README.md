@@ -1,121 +1,174 @@
-<p align="center">
-  <img src="assets/icon.png" width="96" height="96" alt="SlideTab app icon" />
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/readme-banner-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/readme-banner-light.png" />
+  <img src="assets/brand/readme-banner-dark.png" width="840" alt="SlideTab: Trackpad window switching for macOS" />
+</picture>
+
+<p>
+  <strong>Trackpad window switching for macOS. Native Swift, Force Touch haptics, no telemetry.</strong>
 </p>
 
-<h1 align="center">SlideTab</h1>
-
-<p align="center">
-  <strong>Switch Mac windows from your trackpad, with Force Touch haptics.</strong><br/>
-  Rest four fingers, slide to the window you want, lift. Your hands never leave the trackpad.
+<p>
+  <img src="https://img.shields.io/badge/macOS-14%2B-1d1d1f?style=flat-square&logo=apple&logoColor=white" alt="macOS 14+" />
+  <img src="https://img.shields.io/badge/Swift-5.10-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift 5.10" />
+  <img src="https://img.shields.io/badge/Privacy-No_Telemetry_%C2%B7_Offline_License-10B981?style=flat-square" alt="No Telemetry, Offline License" />
 </p>
 
+</div>
+
+---
+
+<h3 align="center">Window Ping-Pong</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/macOS-14%2B-1d1d1f?style=flat-square&logo=apple&logoColor=white" alt="macOS 14 or later" />
-  <img src="https://img.shields.io/badge/Universal-Apple_Silicon_%C2%B7_Intel-1d1d1f?style=flat-square" alt="Universal: Apple Silicon and Intel" />
-  <img src="https://img.shields.io/badge/Price-Free_%C2%B7_%249_Pro-F05138?style=flat-square" alt="30-day Pro trial, free forever, or $9 Pro once" />
-  <img src="https://img.shields.io/badge/Privacy-No_Telemetry-10B981?style=flat-square" alt="No telemetry" />
+  Touch with 4 fingers and lift (<code>0px</code> slide) to bounce straight between your two most recent windows.
+</p>
+<p align="center">
+  <img src="website/demos/slidetab-1-window-ping-pong.gif" width="760" alt="Window Ping-Pong: touch the trackpad with 4 fingers and lift with 0px slide to bounce between your two most recent windows" />
 </p>
 
+<br/>
+
+<h3 align="center">One-Finger Glide</h3>
 <p align="center">
-  <a href="https://slidetab.app/download/SlideTab.dmg"><strong>Download</strong></a> ·
-  <a href="#install">Homebrew</a> ·
-  <a href="https://slidetab.app">Website</a> ·
-  <a href="https://slidetab.app">Try it in your browser</a> ·
-  <a href="https://github.com/slidetab/slidetab/issues">Feedback</a>
+  Summon with 4 fingers, drop 3, and glide or reverse across windows with one relaxed finger.
+</p>
+<p align="center">
+  <img src="website/demos/slidetab-2-one-finger-glide.gif" width="760" alt="One-Finger Glide: summon with 4 fingers, drop 3, and glide across windows with one finger" />
 </p>
 
+<br/>
+
+<h3 align="center">Close &amp; Quit in Place (<code>W</code> / <code>Q</code>)</h3>
 <p align="center">
-  <img src="assets/demos/window-ping-pong.gif" width="760" alt="Window Ping-Pong: a four-finger tap bounces between the two most recent windows" />
+  Press <code>W</code> to close the highlighted window or <code>Q</code> to quit an app without leaving the Switch Bar.
+</p>
+<p align="center">
+  <img src="website/demos/slidetab-3-clean-wq.gif" width="760" alt="Close and Quit in Place: press W to close the highlighted window or Q to quit an app without leaving the bar" />
 </p>
 
-## Install
+<br/>
 
-**Homebrew**
+<h3 align="center">Vertical Window List</h3>
+<p align="center">
+  Switch to the vertical list layout to scan full window titles with a <code>1:1</code> downward glide and parked minimized windows.
+</p>
+<p align="center">
+  <img src="website/demos/slidetab-4-vertical-list.gif" width="760" alt="Vertical Window List: scan full window titles with a 1:1 downward glide and parked minimized windows" />
+</p>
+
+---
+
+## What it does
+
+Rest 4 fingers on your trackpad to summon the Switch Bar, glide left or right with Force Touch alignment haptics, and lift to switch. You can also trigger it with 3 fingers, a 2-finger top-edge scrub, Resting-Thumb Clutch, or Mouse Scroll Switch (`⌥ + Scroll`) on desktop and closed-lid Macs.
+
+- Switch across every individual window (including minimized windows parked at the tail and windows on other Spaces), apps only (`Cmd + Tab`), or the current app (`Cmd + \``). Press on a tile to fan out its open windows or browser tabs, or hold `Space` to peek.
+- Act directly inside the Switch Bar: `W` closes a window, `Q` quits an app, `D` or `H` minimizes or hides, `B` toggles Demo Shield to hide personal messengers during screen shares, and `F`, `/`, or `⌘F` filters open windows and tabs by title, app, git branch, or `:port`.
+- Drag files across windows and Spaces with Carry & Drop. Hold 3+ fingers mid-drag (or tap `Space`) to open the Carry Bar, hover `1.05 s` to raise the target window, or drop onto `Park` to batch items in a floating Carry Pill.
+- Split or expand windows with Resting-Thumb Clutch: park your thumb on the bottom edge and glide 2 fingers left or right to split 50/50, or up to expand to 100%.
+- Track local coding agents in Live Cockpit (`Settings › Coding`): opt-in hooks for Claude Code, Codex, Gemini CLI, Cursor, and Antigravity send `Working`, `Needs You`, `Done`, and `Failed` pulses over macOS `DistributedNotificationCenter` with branch and `:port` tags.
+
+SlideTab runs on an event-driven IOKit and Accessibility architecture (`0.0` idle Energy Impact, no background timers, no Screen Recording permission, no third-party analytics SDKs). Licensing is handled by the first-party open-source [SeatStamp](https://github.com/denissitnikov/seatstamp) package using offline `CryptoKit` Ed25519 verification. Activation contacts `activate.slidetab.app` once with your license key and an irreversible hardware hash; after that, license checks stay offline. One signed weekly update check (app version only) can be turned off in the menu bar menu (`Check for Updates Weekly`). See [PRIVACY.md](PRIVACY.md) for the full breakdown.
+
+---
+
+## Install and pricing
 
 ```bash
 brew install --cask slidetab/tap/slidetab
 ```
 
-**Direct download:** [SlideTab.dmg](https://slidetab.app/download/SlideTab.dmg). Universal binary for Apple Silicon and Intel, macOS 14 Sonoma or later.
+You can also download the notarized Universal DMG from [slidetab.app](https://slidetab.app). A [Raycast extension](raycast-extension/) is included in this repo for controlling SlideTab from Raycast.
 
-Every install starts with a **30-day free trial of SlideTab Pro** (no account, no card), then drops cleanly to **SlideTab Free forever**. Window switching never locks. **SlideTab Pro** is **$9 once** (1 Mac, all future updates included, no subscription; `$59` Team pack for 10 Macs; local pricing in EUR, JPY, CNY, TWD, KRW and INR on the website).
+Requires macOS 14 Sonoma or later.
 
-## What it does
-
-`⌘ Tab` switches apps, not windows. If you have three Chrome windows or two VS Code projects open, you're left with `` ⌘ ` ``, Mission Control, or the mouse. SlideTab puts every window in a bar you drive with your fingers. The trackpad clicks under you as you pass each one.
-
-### Window Ping-Pong
-
-Tap with four fingers and lift without sliding to jump straight back to your previous window. Tap again to come back.
-
-### One-Finger Glide
-
-Summon the bar with four fingers, lift three, and steer with the one that's left. Slide back the other way to reverse.
-
-<p align="center">
-  <img src="assets/demos/one-finger-glide.gif" width="760" alt="One-Finger Glide: summon with four fingers, lift three, and glide across windows with one" />
-</p>
-
-### Close and quit in place
-
-While the bar is open, press `W` to close the highlighted window or `Q` to quit that app. Tidy up without switching to anything. If a window has unsaved changes, SlideTab brings its save prompt to the front instead of hiding it.
-
-<p align="center">
-  <img src="assets/demos/close-and-quit.gif" width="760" alt="Press W to close the highlighted window or Q to quit its app without leaving the bar" />
-</p>
-
-### Vertical list
-
-Prefer reading titles to recognizing icons? Switch to the list layout and glide down through full window titles.
-
-<p align="center">
-  <img src="assets/demos/vertical-list.gif" width="760" alt="Vertical list: glide down through full window titles" />
-</p>
-
-### And the rest
-
-- **Three scopes and instant filter:** every window on your Mac, only the current app's windows (a trackpad `` ⌘ ` ``), or apps only (classic `⌘ Tab`). Press `F`, `/`, or `⌘F` in the bar to filter open windows and browser tabs by title, app, git branch, or `:port`.
-- **Carry & Drop with Park:** hold 3+ fingers mid-drag (or tap `Space`) to drag files across windows and Spaces, or drop onto `Park` to batch items in a floating Carry Pill.
-- **Resting-Thumb Clutch and Mouse Scroll Switch:** park your thumb on the bottom edge and glide 2 fingers left or right to split a window 50/50, or up to expand to 100%. On desktop or closed-lid Macs, hold a modifier and scroll (`⌥ + Scroll`) to drive the Switch Bar.
-- **Demo Shield:** press `B` in the Switch Bar (or turn it on automatically during calls) to hide personal messengers from the bar and your screen while presenting.
-- **Live Cockpit for coding agents:** optional local hooks for Claude Code, Codex, Gemini CLI, Cursor, and Antigravity show `Working`, `Needs You`, `Done`, and `Failed` badges with branch and `:port` tags over local `DistributedNotificationCenter`.
-- **Plays well with macOS:** Mission Control, App Exposé and Spaces gestures pass straight through. Using Three-Finger Drag? The two-finger top-edge mode leaves every other gesture free.
-- **Multi-monitor aware:** raising a window on one display leaves the app's other windows where they are. Minimized and hidden windows wait at the end of the bar.
-- **Doesn't freeze with your apps:** a beachballing app can't stall the bar, because SlideTab stops waiting on it after a fraction of a second.
-- **Stays out of games:** pauses itself in fullscreen games, VMs and remote desktops, with per-app exclusions.
-- **Light:** native Swift, no Electron, 0.0% CPU at rest. Works with built-in trackpads and the Magic Trackpad.
-- **Accessible:** respects Reduce Motion and reads the highlighted window aloud in VoiceOver.
-- **Six languages:** English, 日本語, 简体中文, 繁體中文, Deutsch, 한국어.
-
-## Privacy
-
-SlideTab asks for **Accessibility** permission only, never Screen Recording. It has no telemetry, analytics, crash reporting or third-party SDKs. Window titles, app names and touch data never leave your Mac.
-
-It goes online in two cases:
-
-1. **Weekly update check.** At most once every 7 days it fetches a signed `version2.json` from `slidetab.app`, sending only the app version. You can turn this off in the menu bar menu (**Check for Updates Weekly**).
-2. **License activation.** When you buy, activate or deactivate, it sends your license key and a one-way hardware hash to `activate.slidetab.app`. After that, the license is verified offline.
-
-The licensing code is open source, so you don't have to take this on trust: it's [SeatStamp](https://github.com/denissitnikov/seatstamp).
-
-The full policy, including the website's cookie-free aggregate counters, is at [slidetab.app/privacy](https://slidetab.app/privacy).
+Every install starts with a 30-day trial of SlideTab Pro. After day 30, SlideTab Free remains free forever for core switching and window cleanup. SlideTab Pro is a one-time $9 purchase for 1 Mac (regional pricing in EUR, JPY, CNY, TWD, KRW, and INR), with all future updates included. A $59 Team pack covers 10 Macs with one shareable key and a Stripe invoice.
 
 ## Uninstall
 
-Drag SlideTab to the Trash, or run `brew uninstall --cask slidetab`.
-
-To keep the trial from resetting, a plain uninstall leaves three small files behind. None of them contain personal data. `brew uninstall --zap --cask slidetab` removes the Application Support and Caches folders; to delete the Keychain item as well (or remove all three manually), run:
+Drag `SlideTab.app` to the Trash, then delete the local license anchors (they survive uninstall so trials cannot be trivially reset, and contain no personal data):
 
 ```bash
 rm -rf ~/Library/Application\ Support/com.slidetab.macos ~/Library/Caches/com.slidetab.macos
 security delete-generic-password -s com.slidetab.macos.license-vault
 ```
 
-## Feedback and support
+---
 
-- Bugs and ideas: [open an issue](https://github.com/slidetab/slidetab/issues/new/choose).
-- License or purchase questions: [denis@slidetab.app](mailto:denis@slidetab.app).
+## Build, test, and release
 
-SlideTab is a paid app. Its source code isn't published here. This repository holds the release notes and the issue tracker.
+### Local build and tests
 
-The animated background on slidetab.app is [sphere-gl](https://github.com/denissitnikov/sphere-gl), which is open source too.
+```bash
+swift build
+swift run slidetab-selftest "$PWD"
+./scripts/build-app.sh --install && open /Applications/SlideTab.app
+./scripts/build-app.sh --lab   # isolated lab build with its own bundle id and Keychain
+```
+
+### Licensing (SeatStamp)
+
+Licensing, trial state, signed update manifests, and checkout logic live in the [SeatStamp](https://github.com/denissitnikov/seatstamp) Swift package and its Cloudflare Worker. SlideTab keeps only its configuration in `Sources/SlideTab/SwitcherSettings.swift` (`AppLicensing`) and a verbatim copy of the SeatStamp Worker in `workers/activate/`.
+
+Release tooling wraps `license-tool` with SlideTab's scheme and key directory (`~/.slidetab-keys`):
+
+```bash
+scripts/license-tool.sh --sign-manifest website/version.json
+scripts/license-tool.sh --verify-manifest website/version.json <updatePubB64> <version>
+scripts/license-tool.sh --tag-for-key cs_live_...
+scripts/revoke-key.sh cs_live_...
+```
+
+Never put emails in tags; tags are embedded in plaintext inside the license ticket.
+
+### Developer ID signing and Apple notarization
+
+```bash
+./scripts/notarize.sh
+```
+
+This builds a notarized and stapled Universal `dist/SlideTab-<version>.dmg` (pinned by the Homebrew cask), a `dist/SlideTab.dmg` alias, and `dist/SlideTab-macOS.zip`, verifies the bundle with `spctl -a -vvv -t exec`, and signs `website/version.json` and `website/version2.json`. Copy the `dist/` files into `website/download/` and deploy with `npm run deploy:site`. Release binaries are git-ignored (`dist/` and `website/download/`).
+
+### Cloudflare Workers
+
+```bash
+npm run test:workers     # site + activation Worker tests (Node 22.5+)
+npm run dry-run:workers  # validate both wrangler configs
+npm run deploy:site      # slidetab.app (website + aggregate edge counters)
+npm run deploy:activate  # activate.slidetab.app (seat activation)
+```
+
+See [workers/README.md](workers/README.md) for Worker details.
+
+---
+
+## Repository layout
+
+| Path | Contents |
+| :--- | :--- |
+| `Sources/SlideTab/` | macOS app runtime, HUD, event taps, and `AppLicensing` config |
+| `Sources/SlideTabLogic/` | Foundation-only window labeling and agent hook logic |
+| `Sources/SlideTabModel/` | Shared runtime state, models, and icon/window caches |
+| `Sources/SlideTabSettings/` | SwiftUI Settings panes, interactive stages, and previews |
+| `Sources/SlideTabSeasonalArt/` | Isolated procedural seasonal vector artwork |
+| `Sources/CMultitouchSupport/` | C bridge for private MultitouchSupport framework |
+| `Sources/slidetab-selftest/` | Release invariants, L10n checks, and unit tests |
+| `workers/` | Cloudflare Workers (`site/` for `slidetab.app`, `activate/` for SeatStamp) |
+| `website/` | `slidetab.app` pages, interactive simulator (`sim/`), demos, and signed update feeds |
+| `assets/brand/` | GitHub README banners and social preview artwork |
+| `scripts/` | Build, notarization, license, and setup scripts |
+| `packaging/` | Apple Privacy Manifest, app icon assets, and Homebrew cask |
+| `raycast-extension/` | Raycast extension for SlideTab |
+| `docs/` | Brand guidelines and engineering notes |
+
+---
+
+## Security, privacy, and license
+
+- Security reports: see [SECURITY.md](SECURITY.md)
+- Privacy policy: see [PRIVACY.md](PRIVACY.md)
+- License: proprietary commercial software. See [LICENSE](LICENSE).
+
+Copyright © 2026 Denis Sitnikov. All rights reserved.

@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.9.1] - 2026-11-27
+
+Draggable Carry Pill, Cmd+V paste in Switch Bar filter, parked image clipboard & web drag fixes, and Magic Trackpad reconnect stability
+
+- Draggable Carry Pill: grab the leading grip handle (or Cmd-drag / Option-drag anywhere on the pill) to move the floating Park shelf across the screen or onto another display while keeping one-gesture item drag-out intact
+- Switch Bar Filter Cmd+V paste: paste copied window titles, CJK text, emoji, URLs, ticket IDs, or :port numbers into F / / (Cmd+F) filter mode across all keyboard layouts without blocking on Universal Clipboard
+- Parked images & Safari/web image drags: copying a parked screenshot or image onto the clipboard keeps working after closing the Carry Pill, web <img> drags park as images instead of bare links, and async drops into Slack, Chrome, and Notes never race temp-file cleanup
+- Magic Trackpad Bluetooth hotplug: reconnecting or toggling power on an external Magic Trackpad in clamshell or dual-trackpad setups reconciles immediately after top-edge scrolling
+
 ## [1.9] - 2026-11-25
 
 Crystal Spectrum Glide icon, modular SwiftPM targets, unified event-tap management, and Resting-Thumb Clutch 100% expand
