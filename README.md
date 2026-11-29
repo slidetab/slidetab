@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/macOS-14%2B-1d1d1f?style=flat-square&logo=apple&logoColor=white" alt="macOS 14 or later" />
   <img src="https://img.shields.io/badge/Universal-Apple_Silicon_%C2%B7_Intel-1d1d1f?style=flat-square" alt="Universal: Apple Silicon and Intel" />
-  <img src="https://img.shields.io/badge/Price-Free_%C2%B7_%249_Pro-F05138?style=flat-square" alt="30-day Pro trial, free forever, or $9 Pro once" />
+  <img src="https://img.shields.io/badge/Price-Free_%C2%B7_%2419_Pro-F05138?style=flat-square" alt="14-day Pro trial, free forever, or $19 Pro once (2 Macs)" />
   <img src="https://img.shields.io/badge/Privacy-No_Telemetry-10B981?style=flat-square" alt="No telemetry" />
 </p>
 
@@ -38,7 +38,7 @@ brew install --cask slidetab/tap/slidetab
 
 **Direct download:** [SlideTab.dmg](https://slidetab.app/download/SlideTab.dmg). Universal binary for Apple Silicon and Intel, macOS 14 Sonoma or later.
 
-Every install starts with a **30-day free trial of SlideTab Pro** (no account, no card), then drops cleanly to **SlideTab Free forever**. Window switching never locks. **SlideTab Pro** is **$9 once** (1 Mac, all future updates included, no subscription; `$59` Team pack for 10 Macs; local pricing in EUR, JPY, CNY, TWD, KRW and INR on the website).
+Every install starts with a **14-day free trial of SlideTab Pro** (no account, no card), then drops cleanly to **SlideTab Free forever**. Window switching never locks. **SlideTab Pro** is **$19 once** (2 Macs, all future updates included, no subscription; `$99` Team pack for 10 Macs; local pricing in EUR, JPY, CNY, TWD, KRW and INR on the website).
 
 ## What it does
 

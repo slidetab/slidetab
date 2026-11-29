@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.9.3] - 2026-11-28
+
+2-Mac SlideTab Pro license, 14-day Pro trial, updated regional & Team Pack pricing, and 1-click in-app updates
+
+- 2 Macs per SlideTab Pro license: personal lifetime licenses now activate on up to 2 Macs ($19 · 19 € · ¥2,480 · ¥88 · NT$590 · ₩24,000 · ₹999 once, all future updates included)
+- 14-day SlideTab Pro trial & SlideTab Free forever: every install starts with 14 days of full Pro and steps down cleanly to SlideTab Free on day 15
+- Team Pack ($99, 10 Macs): one shareable license key with company name, Tax ID, and an automatic Stripe invoice
+
+## [1.9.2] - 2026-11-28
+
+1-click in-app updates, 10x faster 120Hz Vertical List scrubbing, instant 300-tab / filter, and cross-Space fixes
+
+- 1-click Update & Relaunch: check What's New in-app and install Ed25519 + Developer ID verified updates in one click
+- Locked 120Hz Vertical List & / Filter: 10x faster list scrubbing, 120x faster 300-tab search, and faster 1st summon
+- Cross-Space & browser efficiency: instant visited-Space window lookup and zero passive Chromium accessibility wakeups
+
 ## [1.9.1] - 2026-11-27
 
 Draggable Carry Pill, Cmd+V paste in Switch Bar filter, parked image clipboard & web drag fixes, and Magic Trackpad reconnect stability
